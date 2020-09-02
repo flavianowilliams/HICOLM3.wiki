@@ -12,9 +12,9 @@ Para a instalação do programa é necessário executar o script *install.sh*, q
 ### Atenção
 * Caso a opção default seja escolhida, o compilador gfortran de deverá estar pré-instalado no seu computador. Para os usuários das distribuições linux baseadas no debian, como ubuntu e linux Mint, a instalação do compilador pode ser feita através do gerenciador de pacotes apt-get. Assim, digite o comando
 ```
-sudo apt install gfortran
+sudo apt install build-essential
 ```
-* Caso queira utilizar o suporte gráfico, o ambiente R deverá estar pré-instalado. Os pacotes do ambiente R poderão ser obtidos em [cran](https://www.r-project.org/). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
+* Caso queira utilizar o suporte gráfico ou os recurso de análise estatística fornecida pelo pacote, o ambiente R deverá estar pré-instalado. Os pacotes do ambiente R poderão ser obtidos em [cran](https://www.r-project.org/). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
 
 
 ## Iniciando uma simulação
