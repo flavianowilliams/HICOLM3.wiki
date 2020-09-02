@@ -1,9 +1,9 @@
 ### Guia do usuário
 
 ## Introdução
-    # Diretórios
-    # Instalação
-    # Execução
+    * Diretórios
+    * Instalação
+    * Execução
 ## Arquivos
-    # Arquivos de entrada
-    # Arquivos de saída
+    * Arquivos de entrada
+    * Arquivos de saída
