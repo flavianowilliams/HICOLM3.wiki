@@ -14,8 +14,7 @@ Para a instalação do programa será necessário executar o script *install.sh*
 ```
 sudo apt install build-essential
 ```
-* Caso queira utilizar o suporte gráfico ou os recurso de análise estatística fornecida pelo pacote, o ambiente R deverá estar pré-instalado. Os pacotes do ambiente R poderão ser obtidos em [cran](https://www.r-project.org/). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
-
+* Caso queira utilizar o suporte gráfico ou os recursos de análise estatística fornecida pelo pacote HICOLM, o ambiente R deverá estar pré-instalado (os pacotes do ambiente R poderão ser obtidos em [cran.org](https://www.r-project.org/)). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
 
 ## Iniciando uma simulação
 
