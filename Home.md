@@ -7,7 +7,7 @@ HICOLM é um pacote computacional destinado a realizar cálculos de sistemas con
 A estrutura do pacote HICOLM baseia-se nos diretórios *src*, *contrib*, *examples* e *docs*. O diretório *src* contém os códigos fontes do programa, o diretório *contrib* os códigos fontes para a execução dos programas auxiliares, o diretório *examples* exemplos de simulações de sistemas físicos e o diretório *docs* contém a documentação do programa.
 
 ## Instalação
-Para a instalação do programa é necessário executar o script *install.sh*, que se encontra no diretório raiz do pacote.
+Para a instalação do programa será necessário executar o script *install.sh*, que se encontra no diretório raiz do pacote.
 
 ### Atenção
 * Caso a opção default seja escolhida, o compilador gfortran de deverá estar pré-instalado no seu computador. Para os usuários das distribuições linux baseadas no debian, como ubuntu e linux Mint, a instalação do compilador pode ser feita através do gerenciador de pacotes apt-get. Assim, digite o comando
