@@ -11,6 +11,11 @@ O programa HICOLM foi inteiramente desenvolvido e testado na plataforma linux Mi
 ```
 ./install.sh
 ```
+ou
+```
+su ./install.sh
+```
+se o usuário optar pela instalação default.
 
 ### Atenção
 * Caso a opção default seja escolhida, o compilador gfortran deverá estar pré-instalado no seu computador. Para os usuários das distribuições linux baseadas no debian, como ubuntu e linux Mint, a instalação do compilador pode ser feita através do gerenciador de pacotes apt-get. Assim, digite o comando
@@ -18,15 +23,6 @@ O programa HICOLM foi inteiramente desenvolvido e testado na plataforma linux Mi
 sudo apt install build-essential
 ```
 * Caso queira utilizar o suporte gráfico ou os recursos de análise estatística fornecida pelo pacote HICOLM, o ambiente R deverá estar pré-instalado (os pacotes do ambiente R poderão ser obtidos em [cran.org](https://www.r-project.org/)). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
-* Caso aceite a opção default de instalação, o script *install.sh* deverá ser executado com permissões de superusuário.
-```
-su ./install.sh
-```
-ou
-```
-sudo ./install.sh
-```
-para usuários de distribuições linux baseados no debian.
 
 ## Iniciando uma simulação
 
