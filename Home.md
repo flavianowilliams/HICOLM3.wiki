@@ -37,8 +37,38 @@ Antes de executar o comando `hicolm`, o usuário deverá fornecer os arquivos *H
 
 ### Arquivos de entrada
 
-#### HICOLM.in
-#### HICOLM.sys
+* Hicolm.in: Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`.
+
+```
+ # direct molecular dynamics
+ 
+ @MDRUNNING or @MDPREPARE
+
+# System information
+
+&STRUCT    
+...
+&END
+
+# MD parameters
+
+&MD
+...
+&END
+
+# Optimization parameters
+
+&OPT
+...
+&END
+
+# Force Field information
+
+&FORCE
+...
+&END
+```
+* HICOLM.sys
 
 ### Arquivos de saída
 
