@@ -34,3 +34,16 @@ Em seguida os arquivos *HICOLM.out*, *HICOLM.md*, *HICOLM.df*, *HICOLM.XSF* e *H
 Antes de executar o comando `hicolm`, o usuário deverá fornecer os arquivos *HICOLM.in* e *HICOLM.sys* na área de trabalho onde o comando está sendo executado.
 
 ## Estrutura de arquivos
+
+### Arquivos de entrada
+
+#### HICOLM.in
+#### HICOLM.sys
+
+### Arquivos de saída
+
+#### HICOLM.out
+#### HICOLM.md
+#### HICOLM.df
+#### HICOLM.XSF
+#### HICOLM.AXSF
