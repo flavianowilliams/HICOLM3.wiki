@@ -23,7 +23,14 @@ sudo apt install build-essential
 ```
 * Caso queira utilizar o suporte gráfico ou os recursos de análise estatística fornecida pelo pacote HICOLM, o ambiente R deverá estar pré-instalado (as dicas para a instalação em uma distribuição linux podem ser obtidas em [cran.r-project.org](https://cran.r-project.org/bin/linux/ubuntu/README.html)). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
 
-## Estrutura de arquivos
-
 ## Iniciando uma simulação
+O usuário poderá iniciar uma simulação executando em seu terminal o comando
+```
+hicolm
+```
+Em seguida os arquivos *HICOLM.out*, *HICOLM.md*, *HICOLM.df*, *HICOLM.XSF* e *HICOLM.AXSF* serão gerados automaticamente.
 
+### Atenção
+Antes de executar o comando `hicolm`, o usuário deverá fornecer os arquivos *HICOLM.in* e *HICOLM.sys* na área de trabalho onde o comando está sendo executado.
+
+## Estrutura de arquivos
