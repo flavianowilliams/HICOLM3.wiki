@@ -43,10 +43,7 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
 <table>
     <thead>
         <tr>
-            <th>Diretiva</th>
-            <th>Tipo</th>
-            <th>Descrição</th>
-            <th>Valor default</th>
+            <th>Diretiva</th><th>Tipo</th><th>Descrição</th><th>Valor default</th>
         </tr>
     </thead>
     <tbody>
@@ -54,19 +51,19 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
             <td rowspan=1>cell</td>
             <td rowspan=1>Obrigatório</td>
             <td rowspan=1>Coordenadas da célula unitária</td>
-            <td>-</td>
+            <td rowspan=1>-----</td>
         </tr>
         <tr>
-            <td rowspan=1>reuse</td>
-            <td rowspan=1>Opicional</td>
-            <td rowspan=1>xxxx</td>
-            <td rowspan=1>xxxx</td>
+            <td rowspan=2>reuse</td>
+            <td rowspan=2>Opicional</td>
+            <td rowspan=2>xxxx</td>
+            <td rowspan=2>xxxx</td>
         </tr>
         <tr>
-            <td rowspan=1>zmatrix</td>
-            <td rowspan=1>Opicional</td>
-            <td rowspan=1>xxxx</td>
-            <td rowspan=1>xxxx</td>
+            <td> zmatrix</td>
+            <td> zmatrix</td>
+            <td> zmatrix</td>
+            <td> zmatrix</td>
         </tr>
     </tbody>
 </table>
