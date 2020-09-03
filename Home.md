@@ -68,6 +68,9 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
     </tbody>
 </table>
 
+#### Atenção!
+Caso a opção reuse for 1, 2 ou 3, o arquivo *HICOLM.XSF* deverá ser fornecido.
+
 ##### **Exemplo**
 Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitária do tipo cúbica simples, onde a constante de rede é de 20 angstrons. Os coordenadas atômicas foram transladadas para o centro da célula,através da opção `translate 0.5 0.5 0.5`.
 ```
