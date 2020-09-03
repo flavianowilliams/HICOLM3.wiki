@@ -37,8 +37,18 @@ Antes de executar o comando `hicolm`, o usuário deverá fornecer os arquivos *H
 
 ### Arquivos de entrada
 
-* Hicolm.in: Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`.
+#### Hicolm.in
 
+Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as diretivas essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as diretivas forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as diretivas referentes ao sistema físico. A Tabela abaixo apresenta as principais diretivas da seção `&STRUCT`,
+
+Diretiva |     Tipo        |            Descrição                    | Valor default |
+:------: | :-----:         |            :--------:                   |    :--------: | 
+  cell   |  Obrigatório    | Coordenadas da célula unitária          |       -       |
+  reuse  |  Opicional      |                                         |       0       |
+ zmatrix |  Opicional      | Tolerância no erro da distância intera  |       0,5 A   |
+    ---  |  ----           | tomica                                  |      ---      |
+    x    |  x              |  tômica adotada pela matriz Z           |        x      |
+:----:   |      :-----:    |             :------:                    |         :----:|
 ```
  # direct molecular dynamics
  
