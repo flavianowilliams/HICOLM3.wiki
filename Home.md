@@ -52,26 +52,26 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
     <tbody>
         <tr>
             <td rowspan=1>cell</td>
+            <td rowspan=1>Obrigatório</td>
+            <td rowspan=1>Coordenadas da célula unitária</td>
+            <td>-</td>
         </tr>
         <tr>
-            <td>L3 Name B</td>
+            <td rowspan=1>reuse</td>
+            <td rowspan=1>Opicional</td>
+            <td rowspan=1>xxxx</td>
+            <td rowspan=1>xxxx</td>
         </tr>
         <tr>
-            <td rowspan=1>L2 Name B</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
+            <td rowspan=1>zmatrix</td>
+            <td rowspan=1>Opicional</td>
+            <td rowspan=1>xxxx</td>
+            <td rowspan=1>xxxx</td>
         </tr>
     </tbody>
 </table>
 
-
-Diretiva |     Tipo        |            Descrição                    | Valor default |
-:------: | :-----:         |            :--------:                   |    :--------: | 
-  cell   |  Obrigatório    | Coordenadas da célula unitária          |       -       |
-  reuse  |  Opicional      |^^             xxx                      ||       0       |
-  xxx    |    xxx          |^^             xxx                      ||       ^^      |
-
+Abaixo temos um exemplo 
 ```
  # direct molecular dynamics
  
