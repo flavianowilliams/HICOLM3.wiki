@@ -1,2 +1,2 @@
 Manual do usuário
-* xxx
+[Home](https://github.com/flavianowilliams/github-wiki-sidebar/wiki/Home)
