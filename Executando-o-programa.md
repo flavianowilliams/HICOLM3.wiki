@@ -1,6 +1,6 @@
 # Principais diretivas do programa HICOLM
 
-Para prosseguir com a execução do programa, o usuário poderá inserir certas diretivas em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto que outras são opicionais. Se as diretivas opicionais forem omitidas no programa, o seu valor default será empregado.
+Para prosseguir com a execução do programa, o usuário poderá inserir certas diretivas em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto que outras são opicionais. Se as diretivas opicionais forem omitidas no programa, o seu valor default será escolhido.
 
 ## Diretivas da seção `&STRUCT`
 
