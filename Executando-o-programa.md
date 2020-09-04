@@ -36,6 +36,12 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <td> Translação das coordenadas atômicas. x, y e z representam as frações das constantes de rede a, b e c.</td>
             <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
+        <tr>
+            <td> zmatrix x</td>
+            <td> opcional</td>
+            <td> Tolerância no erro na determinação dos comprimentos de ligação da molécula. Requerido pela matriz Z.</td>
+            <td style="text-align: center;"> 0.0 0.0 0.0</td>
+        </tr>
     </tbody>
 </table>
 
