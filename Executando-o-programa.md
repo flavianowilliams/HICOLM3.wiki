@@ -40,12 +40,11 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <td> zmatrix x</td>
             <td> opcional</td>
             <td> Tolerância no erro na determinação dos comprimentos de ligação da molécula. Requerido pela matriz Z.</td>
-            <td style="text-align: center;"> 0.0 0.0 0.0</td>
+            <td style="text-align: center;"> 0.5</td>
         </tr>
     </tbody>
 </table>
 
-#### Atenção!
 * Caso a opção reuse for 1, 2 ou 3, o arquivo *HICOLM.XSF* deverá ser fornecido.
 
 ##### **Exemplo**
