@@ -8,7 +8,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
     <col width="150px">
     <col width="100px">
     <col width="450px">
-    <col width="100px">
+    <col width="150px">
     <thead>
         <tr>
             <th>Diretiva</th>
@@ -33,7 +33,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         <tr>
             <td> translate x y z</td>
             <td> opcional</td>
-            <td> xxxxx</td>
+            <td> Translação das coordenadas atômicas. x, y e z representam as frações das constantes de rede a, b e c.</td>
             <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
     </tbody>
