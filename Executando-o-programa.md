@@ -5,7 +5,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 ## Diretivas da seção `&STRUCT`
 
 <table align=center style="table-layout:fixed">
-    <col width="100px">
+    <col width="150px">
     <col width="100px">
     <col width="500px">
     <col width="100px">
@@ -14,7 +14,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <th>Diretiva</th>
             <th>Tipo</th>
             <th>Descrição</th>
-            <th>Default</th>
+            <th style="text-align: center;">Default</th>
         </tr>
     </thead>
     <tbody>
@@ -22,19 +22,19 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <td>cell</td>
             <td>Obrigatório</td>
             <td>Coordenadas da célula unitária</td>
-            <td>-</td>
+            <td style="text-align: center;">-</td>
         </tr>
         <tr>
-            <td>reuse</td>
+            <td>reuse x</td>
             <td>Opicional</td>
-            <td><ul><li>0: O programa não reutiliza a simulação anterior.</li><li>1: O programa reutiliza as coordenadas da simulação anterior.</li><li>2: O programa reutiliza as coordenadas da posição e força da simulação anterior</li><li>2: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior</li></ul></td>
-            <td>0</td>
+            <td><ul><li>x=0: O programa não reutiliza a simulação anterior.</li><li>x=1: O programa reutiliza as coordenadas da simulação anterior.</li><li>x=2: O programa reutiliza as coordenadas da posição e força da simulação anterior.</li><li>x=3: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior.</li></ul></td>
+            <td style="text-align: center;">0</td>
         </tr>
         <tr>
+            <td> translate x y z</td>
+            <td> opicional</td>
             <td> xxxxx</td>
-            <td> xxxxx</td>
-            <td> xxxxx</td>
-            <td> xxxxx</td>
+            <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
     </tbody>
 </table>
