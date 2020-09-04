@@ -1,33 +1,40 @@
 # Principais diretivas do programa HICOLM
 
-Para prosseguir com a execução do programa, o usuário poderá inserir certas diretivas em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto que outras são opicionais. Se as diretivas opicionais forem omitidas no programa, o seu valor default será escolhido.
+Para prosseguir com a execução do programa, o usuário poderá inserir certas diretivas em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto outras são opicionais. Se o usuário escolher omitir as diretivas opicionais, o seu valor default será atribuído no lugar.
 
 ## Diretivas da seção `&STRUCT`
 
-<table align=center>
+<table align=center style="table-layout:fixed">
+    <col width="100px">
+    <col width="100px">
+    <col width="500px">
+    <col width="100px">
     <thead>
         <tr>
-            <th>Diretiva</th><th>Tipo</th><th>Descrição</th><th>Default</th>
+            <th>Diretiva</th>
+            <th>Tipo</th>
+            <th>Descrição</th>
+            <th>Default</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td rowspan=1>cell</td>
-            <td rowspan=1>Obrigatório</td>
-            <td rowspan=1>Coordenadas da célula unitária</td>
-            <td rowspan=1>-</td>
+            <td>cell</td>
+            <td>Obrigatório</td>
+            <td>Coordenadas da célula unitária</td>
+            <td>-</td>
         </tr>
         <tr>
-            <td rowspan=1>reuse</td>
-            <td rowspan=1>Opicional</td>
-            <td rowspan=1>xxxxxxxxxxxxx</td>
-            <td rowspan=1>0</td>
+            <td>reuse</td>
+            <td>Opicional</td>
+            <td><ul><li>0: O programa não reutiliza a simulação anterior.</li><li>1: O programa reutiliza as coordenadas da simulação anterior.</li><li>2: O programa reutiliza as coordenadas da posição e força da simulação anterior</li><li>2: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior</li></ul></td>
+            <td>0</td>
         </tr>
         <tr>
-            <td rowspan=1> xxxxx</td>
-            <td rowspan=1> xxxxx</td>
-            <td rowspan=1> xxxxx</td>
-            <td rowspan=1> xxxxx</td>
+            <td> xxxxx</td>
+            <td> xxxxx</td>
+            <td> xxxxx</td>
+            <td> xxxxx</td>
         </tr>
     </tbody>
 </table>
