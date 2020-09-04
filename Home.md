@@ -29,7 +29,7 @@ sudo apt install build-essential
 
 * Hicolm.in
 
-Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as diretivas essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as diretivas forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as diretivas referentes ao sistema físico. Abaixo segue um exemplo de como escrever o programa *HICOLM.in*
+Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as diretivas essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as diretivas forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as diretivas referentes ao sistema físico. Abaixo segue um exemplo de como escrever o programa *HICOLM.in*.
 ```
  # direct molecular dynamics
  
@@ -62,6 +62,18 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
 
 * HICOLM.sys
 
+Contém as coordenadas atômicas e demais informações pertinentes de cada tipo molecular, como a quantidade de tipos moleculares, quantidade de moléculas, quantidade de sítios de cada molécula, classificação de cada sítio de acordo com o modelo AMBER99 e as cargas parciais,
+
+```
+    1
+H2O         100    3
+ OW HW HW
+-0.8340 0.4170 0.4170
+    8      5.29770100     12.22297800     19.92931800
+    1      4.72481900     13.03438700     19.81360300
+    1      5.30418400     11.42751000     20.53525100
+    ...
+```
 ### Arquivos de saída
 
 * HICOLM.out
