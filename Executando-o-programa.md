@@ -26,13 +26,13 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         </tr>
         <tr>
             <td>reuse x</td>
-            <td>Opicional</td>
+            <td>Opcional</td>
             <td><ul><li>x=0: O programa não reutiliza a simulação anterior.</li><li>x=1: O programa reutiliza as coordenadas posição da simulação anterior.</li><li>x=2: O programa reutiliza as coordenadas da posição e força da simulação anterior.</li><li>x=3: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior.</li></ul></td>
             <td style="text-align: center;">0</td>
         </tr>
         <tr>
             <td> translate x y z</td>
-            <td> opicional</td>
+            <td> opcional</td>
             <td> xxxxx</td>
             <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
