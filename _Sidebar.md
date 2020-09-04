@@ -1,2 +1,4 @@
 Manual do usuário
-[Home](https://github.com/flavianowilliams/github-wiki-sidebar/wiki/Home)
+
+* [Introdução](https://github.com/flavianowilliams/HICOLM/wiki)
+* [Executando o programa](https://github.com/flavianowilliams/HICOLM/wiki/Executando-o-programa)
