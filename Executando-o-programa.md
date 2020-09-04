@@ -1,13 +1,3 @@
-# Iniciando uma simulação
-O usuário poderá iniciar uma simulação executando em seu terminal o comando
-```
-hicolm
-```
-Em seguida os arquivos *HICOLM.out*, *HICOLM.md*, *HICOLM.df*, *HICOLM.XSF* e *HICOLM.AXSF* serão gerados automaticamente.
-
-#### Atenção
-Antes de executar o comando `hicolm`, o usuário deverá fornecer os arquivos *HICOLM.in* e *HICOLM.sys* na área de trabalho onde o comando está sendo executado.
-
 # Estrutura de arquivos
 
 ## Arquivos de entrada
