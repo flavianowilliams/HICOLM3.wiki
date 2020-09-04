@@ -7,7 +7,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 <table align=center style="table-layout:fixed">
     <col width="150px">
     <col width="100px">
-    <col width="500px">
+    <col width="450px">
     <col width="100px">
     <thead>
         <tr>
