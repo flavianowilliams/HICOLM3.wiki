@@ -48,7 +48,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 * Caso a opção reuse for 1, 2 ou 3, o arquivo *HICOLM.XSF* deverá ser fornecido.
 
 ##### **Exemplo**
-Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitária do tipo cúbica simples, onde a constante de rede é de 20 angstrons. Os coordenadas atômicas foram transladadas para o centro da célula,através da opção `translate`.
+Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitária do tipo cúbica simples, onde a constante de rede é de 20 angstrons. Neste caso, as coordenadas atômicas que se encontram na origem foram transladadas para o centro da célula, através da opção `translate`.
 ```
 &STRUCT    
   cell
