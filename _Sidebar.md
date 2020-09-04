@@ -1,4 +1,4 @@
 Manual do usuário
 
 * [Introdução](https://github.com/flavianowilliams/HICOLM/wiki)
-* [Executando o programa](https://github.com/flavianowilliams/HICOLM/wiki/Executando-o-programa)
+* [Diretivas do programa](https://github.com/flavianowilliams/HICOLM/wiki/Executando-o-programa)
