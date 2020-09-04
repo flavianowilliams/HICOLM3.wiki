@@ -1,9 +1,11 @@
+# Introdução
+
 HICOLM é um pacote computacional destinado a realizar cálculos de sistemas condensados através da utilização de técnicas baseadas em modelagem molecular, onde atualmente. Atualmente a dinâmica molecular e técnicas baseadas em análise de dados vem sendo amplamente empregadas como recursos metodológicos para a obtenção e interpretação de propriedades fisico-químicas. Mais informações podem ser encontradas em [doi: 10.22456/2175-2745.92486](https://seer.ufrgs.br/rita/article/view/RITA_VOL26_NR3_90).
 
-# Diretórios
+## Diretórios
 A estrutura do pacote HICOLM baseia-se nos diretórios *src*, *contrib*, *examples* e *docs*. O diretório *src* contém os códigos fontes do programa HICOLM. o diretório *contrib* contém os códigos fontes e scripts para a execução dos programas auxiliares, como scripts de análises estatísticas e produção de gráficos, parâmetros requiridos pelo campo de força AMBER99, cálculo de espectro vibracional e código para a geração do programa hsystem, que possui a finalidade de gerar o arquivo *HICOLM.sys*, necessário para a execução do programa hicolm. o diretório *examples* possui exemplos de simulações de alguns sistemas físicos, que podem auxiliar iniciantes no aprendizado das primeiras simulações. O diretório *docs* contém documentações referentes a funcionalidade e estrutura do programa.
 
-# Instalação
+## Instalação
 O programa HICOLM foi inteiramente desenvolvido e testado na plataforma linux Mint, portanto é sugerido a instalação e execução em ambientes Linux. Para a instalação será necessário executar o script *install.sh*, que se encontra no diretório raiz do pacote. Portanto digite o comando
 ```
 ./install.sh
@@ -21,9 +23,9 @@ sudo apt install build-essential
 ```
 * Caso queira utilizar o suporte gráfico ou os recursos de análise estatística fornecida pelo pacote HICOLM, o ambiente R deverá estar pré-instalado (as dicas para a instalação em uma distribuição linux podem ser obtidas em [cran.r-project.org](https://cran.r-project.org/bin/linux/ubuntu/README.html)). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
 
-# Estrutura de arquivos
+## Estrutura de arquivos
 
-## Arquivos de entrada
+### Arquivos de entrada
 
 * Hicolm.in
 
@@ -72,7 +74,7 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 ```
 * HICOLM.sys
 
-## Arquivos de saída
+### Arquivos de saída
 
 * HICOLM.out
 * HICOLM.md
