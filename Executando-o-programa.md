@@ -46,7 +46,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 </table>
 
 * Se reuse for 1, 2 ou 3 o usuário deverá fornecer o arquivo *HICOLM.XSF* da simulação anterior.
-* Caso os valores fornecidos para as diretivas opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das diretivas obrigatórias, uma mensagem de erro irá aparecer e a execução do programa será interrompida.
+* Caso os valores fornecidos para as diretivas opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das diretivas obrigatórias, uma mensagem de erro irá aparecer em *HICOLM.out*, e o programa irá terminar.
 
 ##### **Exemplo**
 Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitária do tipo cúbica simples, onde a constante de rede é de 20 angstrons. Neste caso, as coordenadas atômicas que se encontram na origem foram transladadas para o centro da célula, através da opção `translate`.
