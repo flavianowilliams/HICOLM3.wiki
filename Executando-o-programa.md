@@ -21,7 +21,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         <tr>
             <td>cell</td>
             <td>Obrigatório</td>
-            <td>Coordenadas da célula unitária</td>
+            <td>Coordenadas da célula unitária. O programa utiliza a célula ortorrômbica simples na aplicação das condições de contorno periódicas.</td>
             <td style="text-align: center;">-</td>
         </tr>
         <tr>
@@ -39,7 +39,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         <tr>
             <td> zmatrix x</td>
             <td> Opcional</td>
-            <td> Tolerância no erro na determinação dos comprimentos de ligação da molécula. Requerido pela matriz Z.</td>
+            <td> Erro máximo no cálculo dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
             <td style="text-align: center;"> 0.5</td>
         </tr>
     </tbody>
