@@ -64,7 +64,7 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
 
 * HICOLM.sys
 
-Contém informações relevantes a respeito do sistema físico, como as coordenadas atômicas e demais informações pertinentes de cada tipo molecular (quantidade de tipos moleculares, quantidade de moléculas, quantidade de sítios de cada molécula, classificação de cada sítio de acordo com o modelo AMBER99 e as cargas parciais),
+Contém informações relevantes a respeito do sistema físico, como as coordenadas atômicas e demais informações pertinentes de cada tipo molecular (quantidade de tipos moleculares, quantidade de moléculas, quantidade de sítios de cada molécula, classificação de cada sítio de acordo com o modelo AMBER99 e as cargas parciais, respectivamente),
 ```
     1
 H2O         100    3
