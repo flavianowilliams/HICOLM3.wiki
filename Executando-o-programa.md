@@ -39,7 +39,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         <tr>
             <td> zmatrix x</td>
             <td> Opcional</td>
-            <td> Erro máximo no cálculo dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
+            <td> Erro máximo na determinação dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
             <td style="text-align: center;"> 0.5</td>
         </tr>
     </tbody>
