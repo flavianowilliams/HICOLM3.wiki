@@ -31,7 +31,7 @@ sudo apt install build-essential
 
 Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as diretivas essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as diretivas forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira realizar a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as diretivas referentes ao sistema físico. Abaixo segue um exemplo de como escrever o programa *HICOLM.in*.
 ```
- # direct molecular dynamics
+ # Choose of the computational procedure
  
  @MDRUNNING or @MDPREPARE
 
