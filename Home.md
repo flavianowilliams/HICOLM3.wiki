@@ -29,7 +29,7 @@ sudo apt install build-essential
 
 * Hicolm.in
 
-Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as diretivas essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as diretivas forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as diretivas referentes ao sistema físico. Abaixo segue um exemplo de como montar o programa *HICOLM.in*.
+Contém informações relevantes sobre o sistema físico, parâmetros de dinâmica molecular e campo de força. Praticamente é constituída por três seções distintas e o cabeçalho. Nas seções `&STRUCT`, `&MD` e `&FORCE` o usuário irá definir as variáveis essenciais para a simulação, onde algumas são obrigatórias e outras opicionais. Caso as variáveis forem omitidas, o seu valor default será utilizado. No cabeçalho o usuário deverá fornecer o cálculo que pretende realizar. Caso queira minimização da energia do sistema utilize a opção `@MDPREPARE`, caso queira a dinâmica molecular utilize a opção `@MDRUNNING`. Cada seção inicia-se com o símbolo `&` e termina com `&END`. Na seção `&STRUCT` o usuário fornece as variáveis referentes ao sistema físico. Abaixo segue um exemplo de como montar o programa *HICOLM.in*.
 ```
  # Choose of the computational procedure
  
@@ -60,7 +60,7 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
 &END
 ```
 #### Atenção
-É válido lembrar que a ordem nos quais as diretivas ou as seções são apresentadas não interferem na sua interpretação, desde que cada diretiva esteja dentro de sua seção correspondente.
+É válido lembrar que a ordem nos quais as variáveis ou as seções são apresentadas não interferem na sua interpretação, desde que cada variável esteja dentro de sua seção correspondente.
 
 * HICOLM.sys
 
