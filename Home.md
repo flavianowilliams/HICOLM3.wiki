@@ -80,10 +80,24 @@ O arquivo *HICOLM.sys* é gerado a partir do comando `hsystem`, que pode ser dig
 ### Arquivos de saída
 
 * HICOLM.out
+
+Contém informações relevantes sobre a simulação, como o campo de força, quantidade de moléculas, etc.
+
 * HICOLM.md
+
+Contém valores de energia, força, velocidade e posições atômicas e propriedades termodinâmicas a cada ciclo MD.
+
 * HICOLM.df
+
+Contém valores das principais variáveis termodinâmicas em função do tempo de simulação, como o volume, temperatura, pressão e energia, no formato de um dataframe. O arquivo *HICOLM.df* é útil para a construção de gráficos e análise de dados.
+
 * HICOLM.XSF
+
+Contém os valores de posição, força, velocidade e coordenadas da célula untitária referente ao último ciclo MD. O arquivo se encontra no formato XSF, que pode ser interpretado através de programas de visualização como o [XCrysDen](http://www.xcrysden.org/doc/XSF.html);
+
 * HICOLM.AXSF
+
+Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no AXSF e é perfeito para a construção e visualização de animações e vídeos.
 
 # Iniciando uma simulação
 O usuário poderá iniciar uma simulação executando em seu terminal o comando
