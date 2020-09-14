@@ -97,7 +97,7 @@ Contém os valores de posição, força, velocidade e coordenadas da célula unt
 
 * HICOLM.AXSF
 
-Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato [AXSF] (http://www.xcrysden.org/doc/XSF.html#__toc__7) e é perfeito para a construção e visualização de animações e vídeos.
+Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato [AXSF](http://www.xcrysden.org/doc/XSF.html#__toc__7) e é perfeito para a construção e visualização de animações e vídeos.
 
 # Iniciando uma simulação
 O usuário poderá iniciar uma simulação executando em seu terminal o comando
