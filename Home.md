@@ -93,11 +93,11 @@ Contém valores das principais variáveis termodinâmicas em função do tempo d
 
 * HICOLM.XSF
 
-Contém os valores de posição, força, velocidade e coordenadas da célula untitária referente ao último ciclo MD. O arquivo se encontra no formato XSF, que pode ser interpretado através de programas de visualização como o [XCrysDen](http://www.xcrysden.org/doc/XSF.html);
+Contém os valores de posição, força, velocidade e coordenadas da célula untitária referente ao último ciclo MD. O arquivo se encontra no formato XSF, que pode ser interpretado através de programas de visualização como o [XCrysDen](http://www.xcrysden.org/Documentation.html);
 
 * HICOLM.AXSF
 
-Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato AXSF e é perfeito para a construção e visualização de animações e vídeos.
+Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato [AXSF] (http://www.xcrysden.org/doc/XSF.html#__toc__7) e é perfeito para a construção e visualização de animações e vídeos.
 
 # Iniciando uma simulação
 O usuário poderá iniciar uma simulação executando em seu terminal o comando
