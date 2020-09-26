@@ -113,10 +113,15 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
             <td style="text-align: center;">x</td>
         </tr>
         <tr>
-            <td>rcutoff</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
+            <td>rcutoff x y</td>
+            <td>Obrigatório</td>
+            <td>
+                <ul>
+                    <li>x: Raio de corte.</li>
+                    <li>y: Largura do raio de corte.</li>
+                </ul>
+            </td>
+            <td style="text-align: center;">0.9 0.1</td>
         </tr>
     </tbody>
 </table>
