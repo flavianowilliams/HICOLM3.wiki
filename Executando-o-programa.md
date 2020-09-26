@@ -59,3 +59,8 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
   translate 0.5 0.5 0.5
 &END
 ```
+
+## Variáveis da seção `&MD`
+
+## Variáveis da seção `&FORCE`
+
