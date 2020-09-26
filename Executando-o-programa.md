@@ -62,5 +62,29 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Variáveis da seção `&MD`
 
+<table align=center style="table-layout:fixed">
+    <col width="150px">
+    <col width="100px">
+    <col width="450px">
+    <col width="150px">
+    <thead>
+        <tr>
+            <th>Variável</th>
+            <th>Tipo</th>
+            <th>Descrição</th>
+            <th style="text-align: center;">Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>nhist</td>
+            <td>Obrigatório</td>
+            <td>xxx.</td>
+            <td style="text-align: center;">-</td>
+        </tr>
+    </tbody>
+</table>
+
+
 ## Variáveis da seção `&FORCE`
 
