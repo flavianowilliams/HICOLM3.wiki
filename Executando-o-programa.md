@@ -80,7 +80,43 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
             <td>nhist</td>
             <td>Obrigatório</td>
             <td>xxx.</td>
-            <td style="text-align: center;">-</td>
+            <td style="text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td>nrelax</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
+        </tr>
+        <tr>
+            <td>ntrialmax</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
+        </tr>
+        <tr>
+            <td>text</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
+        </tr>
+        <tr>
+            <td>preext</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
+        </tr>
+        <tr>
+            <td>timestep</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
+        </tr>
+        <tr>
+            <td>rcutoff</td>
+            <td></td>
+            <td></td>
+            <td style="text-align: center;">x</td>
         </tr>
     </tbody>
 </table>
