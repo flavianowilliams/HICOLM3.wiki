@@ -114,7 +114,7 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
         </tr>
         <tr>
             <td>rcutoff x y</td>
-            <td>Obrigatório</td>
+            <td>Opcional</td>
             <td>
                 <ul>
                     <li>x: Raio de corte.</li>
