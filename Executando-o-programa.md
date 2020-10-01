@@ -129,7 +129,7 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Variáveis da seção `&FORCE`
 
-A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`.
+A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`. Ambas subseções são opcionais, caso sejam omitidas o programa adotará as opções padrão de acordo com o campo de força AMBER99.
 
 <table align=center style="table-layout:fixed">
     <col width="150px">
