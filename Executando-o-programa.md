@@ -146,10 +146,10 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
         <tr>
             <td>electrostatic</td>
             <td>Opcional</td>
-            <td><ul><li>coul: Potencial eletrostático padrão;<li>Force shifted coulomb sum.</li></li></ul></td>
+            <td><ul><li>coul: Potencial eletrostático padrão;<li>fscs: Damped shifted force method.</li></li></ul></td>
             <td style="text-align: center;">fscs</td>
         </tr>
     </tbody>
 </table>
 
-* Testes realizados para alguns sistemas condensados demonstraram que o método *fscs*, que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+* Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581), que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
