@@ -129,3 +129,27 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Variáveis da seção `&FORCE`
 
+<table align=center style="table-layout:fixed">
+    <col width="150px">
+    <col width="100px">
+    <col width="450px">
+    <col width="150px">
+    <thead>
+        <tr>
+            <th>Variável</th>
+            <th>Tipo</th>
+            <th>Descrição</th>
+            <th style="text-align: center;">Default</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>electrostatic</td>
+            <td>Opcional</td>
+            <td><ul><li>coul: Potencial eletrostático padrão;<li>Force shifted coulomb sum.</li></li></ul></td>
+            <td style="text-align: center;">fscs</td>
+        </tr>
+    </tbody>
+</table>
+
+* Testes realizados para alguns sistemas condensados demonstraram que o método *fscs*, que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
