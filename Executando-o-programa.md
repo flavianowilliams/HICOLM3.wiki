@@ -129,6 +129,8 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Variáveis da seção `&FORCE`
 
+A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`.
+
 <table align=center style="table-layout:fixed">
     <col width="150px">
     <col width="100px">
@@ -152,4 +154,4 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
     </tbody>
 </table>
 
-* Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581), que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+* Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581), que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
