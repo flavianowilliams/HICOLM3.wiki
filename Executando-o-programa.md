@@ -37,7 +37,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <td style="text-align:center"> 0.0 0.0 0.0</td>
         </tr>
         <tr>
-            <td style="text-align:center"> zmatrix x</td>
+            <td style="text-align:center"> zmatrix</td>
             <td style="text-align:center"> Opcional</td>
             <td> Erro máximo na determinação dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
             <td style="text-align:center"> 0.5</td>
