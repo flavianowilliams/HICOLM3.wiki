@@ -134,8 +134,32 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
     </tbody>
 </table>
 
-* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo ([berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e as constantes temporais &tau;<sub>T</sub> e &tau;<sub>p</sub> referentes ao controle do termostato e barostato respectivamente em picossegundos.
+* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo ([Berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [Nosé-Hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e as constantes temporais &tau;<sub>T</sub> e &tau;<sub>p</sub> referentes ao controle do termostato e barostato respectivamente em picossegundos.
+* Geralmente valores entre 0,1 e 2 ps são considerados aceitáveis para &tau;<sub>T</sub> e &tau;<sub>p</sub>.
 * No caso do ensemble *npt berendsen* o usuário também deverá fornecer a compressibilidade isotérmica (De acordo com Berendsen, para líquidos um valor aceitável seria aproximadamente 4,9x10<sup>-5</sup> atm<sup>-1</sup>).
+
+##### **Exemplo**
+Abaixo temos um exemplo de uma simulação a 1 atm e 300 K de pressão e temperatura durante 150000 passos em um ensemble canônico com o termostato Nosé-Hoover. O timestep escolhido foi 0,001 ps. Multiplicando o timestep pela quantidade de passos resulta em um tempo de simulação de 150 ps.
+```
+&STRUCT    
+preext 1.0
+text 300.0
+ntrialmax 150000
+timestep 0.000001
+ensemble nvt hoover 0.7
+rcutoff 6.5 0.1
+&END
+```
+
+##### **Exemplo**
+Abaixo temos outro exemplo. Neste caso o ensemble escolhido foi *npt Berendsen* com os controles de 0,7 e 0,5 ps para a temperatura e pressão. Nota-se o valor 4,9x10<sup>-5</sup> atm<sup>-1</sup> para a compressibilidade isotérmica. Neste caso também foram considerados 6,5 e 0,1 para o raio de corte e a largura do raio de corte.
+```
+&STRUCT    
+ntrialmax 150000
+ensemble nvt hoover 0.7 0.5 4.9e-5
+rcutoff 6.5 0.1
+&END
+```
 
 ## Variáveis da seção `&FORCE`
 
