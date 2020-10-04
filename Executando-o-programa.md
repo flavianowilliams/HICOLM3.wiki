@@ -141,22 +141,22 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
 ##### **Exemplo**
 Abaixo temos um exemplo de uma simulação a 1 atm e 300 K de pressão e temperatura durante 150000 passos em um ensemble canônico com o termostato Nosé-Hoover. O timestep escolhido foi 0,001 ps. Multiplicando o timestep pela quantidade de passos resulta em um tempo de simulação de 150 ps.
 ```
-&STRUCT    
-preext 1.0
-text 300.0
-ntrialmax 150000
-timestep 0.001
-ensemble nvt hoover 0.7
+&MD
+  preext 1.0
+  text 300.0
+  ntrialmax 150000
+  timestep 0.001
+  ensemble nvt hoover 0.7
 &END
 ```
 
 ##### **Exemplo**
 Abaixo temos outro exemplo. Neste caso o ensemble escolhido foi *npt Berendsen* com os controles de 0,7 e 0,5 ps para a temperatura e pressão. Nota-se o valor 4,9x10<sup>-5</sup> atm<sup>-1</sup> para a compressibilidade isotérmica. Neste caso também foram considerados 6,5 e 0,1 <span>&#8491;</span> para o raio de corte e a largura do raio de corte.
 ```
-&STRUCT    
-ntrialmax 150000
-ensemble npt berendsen 0.7 0.5 4.9e-5
-rcutoff 6.5 0.1
+&MD
+  ntrialmax 150000
+  ensemble npt berendsen 0.7 0.5 4.9e-5
+  rcutoff 6.5 0.1
 &END
 ```
 
