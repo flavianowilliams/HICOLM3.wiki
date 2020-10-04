@@ -26,19 +26,19 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         </tr>
         <tr>
             <td style="text-align: center;">reuse x</td>
-            <td>Opcional</td>
+            <td style="text-align: center;">Opcional</td>
             <td><ul><li>x=0: O programa não reutiliza a simulação anterior.</li><li>x=1: O programa reutiliza as coordenadas posição da simulação anterior.</li><li>x=2: O programa reutiliza as coordenadas da posição e força da simulação anterior.</li><li>x=3: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior.</li></ul></td>
             <td style="text-align: center;">0</td>
         </tr>
         <tr>
             <td style="text-align: center;"> translate x y z</td>
-            <td> Opcional</td>
+            <td style="text-align: center;"> Opcional</td>
             <td> Translação das coordenadas atômicas. x, y e z representam as frações das constantes de rede a, b e c.</td>
             <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
         <tr>
             <td style="text-align: center;"> zmatrix x</td>
-            <td> Opcional</td>
+            <td style="text-align: center;"> Opcional</td>
             <td> Erro máximo na determinação dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
             <td style="text-align: center;"> 0.5</td>
         </tr>
