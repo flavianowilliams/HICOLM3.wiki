@@ -1,8 +1,8 @@
-# Principais variáveis do programa HICOLM
+# Principais parâmetros do programa HICOLM
 
-Para prosseguir com a execução do programa, o usuário poderá inserir certas variáveis em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto outras são opcionais. Se o usuário escolher por omitir as variáveis opcionais, o seu valor default será atribuído no lugar.
+Para prosseguir com a execução do programa, o usuário poderá inserir certas parâmetros em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto outras são opcionais. Se o usuário escolher por omitir as parâmetros opcionais, o seu valor default será atribuído no lugar.
 
-## Variáveis da seção `&STRUCT`
+## Parâmetros da seção `&STRUCT`
 
 <table style="table-layout:fixed; text-align=center;">
     <col width="150px">
@@ -11,7 +11,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
     <col width="150px">
     <thead>
         <tr>
-            <th style="text-align:center;">Variável</th>
+            <th style="text-align:center;">Parâmetro</th>
             <th style="text-align:center;">Tipo</th>
             <th>Descrição</th>
             <th style="text-align:center;">Default</th>
@@ -46,7 +46,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 </table>
 
 * Se reuse for 1, 2 ou 3 o usuário deverá fornecer o arquivo *HICOLM.XSF* da simulação anterior.
-* Caso os valores fornecidos para as variáveis opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das variáveis obrigatórias, uma mensagem de erro irá aparecer em *HICOLM.out* e o programa irá terminar.
+* Caso os valores fornecidos para as parâmetros opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das parâmetros obrigatórias, uma mensagem de erro irá aparecer em *HICOLM.out* e o programa irá terminar.
 
 ##### **Exemplo**
 Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitária do tipo cúbica simples, onde a constante de rede é de 20 angstrons. Neste caso, as coordenadas atômicas que se encontram na origem foram transladadas para o centro da célula através da opção `translate`.
@@ -60,7 +60,7 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 &END
 ```
 
-## Variáveis da seção `&MD`
+## Parâmetros da seção `&MD`
 
 Na seção `&MD` o usuário define os parâmetros referentes ao processo de dinâmica molecular, como a pressão, temperatura, ensemble estatístico, timestep, quantidade de passos, etc.
 
@@ -71,7 +71,7 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
     <col width="150px">
     <thead>
         <tr>
-            <th>Variável</th>
+            <th>Parâmetro</th>
             <th>Tipo</th>
             <th>Descrição</th>
             <th style="text-align: center;">Default</th>
@@ -94,13 +94,13 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
             <td>text</td>
             <td>Opcional</td>
             <td>Temperatura desejada.</td>
-            <td style="text-align: center;">0</td>
+            <td style="text-align: center;">0.0</td>
         </tr>
         <tr>
             <td>preext</td>
             <td>Opcional</td>
             <td>Pressão desejada.</td>
-            <td style="text-align: center;">1</td>
+            <td style="text-align: center;">1.0</td>
         </tr>
         <tr>
             <td>timestep</td>
@@ -160,7 +160,7 @@ rcutoff 6.5 0.1
 &END
 ```
 
-## Variáveis da seção `&FORCE`
+## Parâmetros da seção `&FORCE`
 
 A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals e coulombianas). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`. Ambas subseções são opcionais, caso sejam omitidas o programa adotará as opções padrão de acordo com o campo de força AMBER99.
 
@@ -171,7 +171,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
     <col width="150px">
     <thead>
         <tr>
-            <th>Variável</th>
+            <th>Parâmetro</th>
             <th>Tipo</th>
             <th>Descrição</th>
             <th style="text-align: center;">Default</th>
