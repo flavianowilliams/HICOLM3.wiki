@@ -4,7 +4,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 
 ## Variáveis da seção `&STRUCT`
 
-<table align=center style="table-layout:fixed">
+<table style="table-layout:fixed; text-align=center;">
     <col width="150px">
     <col width="100px">
     <col width="450px">
