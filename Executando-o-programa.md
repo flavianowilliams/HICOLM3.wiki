@@ -4,7 +4,6 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 
 ## Variáveis da seção `&STRUCT`
 
-<div>
 <table style="table-layout:fixed; text-align=center;">
     <col width="150px">
     <col width="100px">
@@ -26,26 +25,25 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
             <td style="text-align: center;">-</td>
         </tr>
         <tr>
-            <td>reuse x</td>
+            <td style="text-align: center;">reuse x</td>
             <td>Opcional</td>
             <td><ul><li>x=0: O programa não reutiliza a simulação anterior.</li><li>x=1: O programa reutiliza as coordenadas posição da simulação anterior.</li><li>x=2: O programa reutiliza as coordenadas da posição e força da simulação anterior.</li><li>x=3: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior.</li></ul></td>
             <td style="text-align: center;">0</td>
         </tr>
         <tr>
-            <td> translate x y z</td>
+            <td style="text-align: center;"> translate x y z</td>
             <td> Opcional</td>
             <td> Translação das coordenadas atômicas. x, y e z representam as frações das constantes de rede a, b e c.</td>
             <td style="text-align: center;"> 0.0 0.0 0.0</td>
         </tr>
         <tr>
-            <td> zmatrix x</td>
+            <td style="text-align: center;"> zmatrix x</td>
             <td> Opcional</td>
             <td> Erro máximo na determinação dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
             <td style="text-align: center;"> 0.5</td>
         </tr>
     </tbody>
 </table>
-</div>
 
 * Se reuse for 1, 2 ou 3 o usuário deverá fornecer o arquivo *HICOLM.XSF* da simulação anterior.
 * Caso os valores fornecidos para as variáveis opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das variáveis obrigatórias, uma mensagem de erro irá aparecer em *HICOLM.out* e o programa irá terminar.
