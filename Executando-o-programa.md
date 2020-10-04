@@ -11,16 +11,16 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
     <col width="150px">
     <thead>
         <tr>
-            <th>Variável</th>
-            <th>Tipo</th>
+            <th style="text-align: center;">Variável</th>
+            <th style="text-align: center;">Tipo</th>
             <th>Descrição</th>
             <th style="text-align: center;">Default</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>cell</td>
-            <td>Obrigatório</td>
+            <td style="text-align: center;">cell</td>
+            <td style="text-align: center;">Obrigatório</td>
             <td>Coordenadas da célula unitária. O programa utiliza a célula ortorrômbica simples na aplicação das condições de contorno periódicas.</td>
             <td style="text-align: center;">-</td>
         </tr>
@@ -99,13 +99,13 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
         <tr>
             <td>preext</td>
             <td>Opcional</td>
-            <td>Pressão desejada</td>
+            <td>Pressão desejada.</td>
             <td style="text-align: center;">1</td>
         </tr>
         <tr>
             <td>timestep</td>
             <td>Opcional</td>
-            <td>Timestep</td>
+            <td>Timestep.</td>
             <td style="text-align: center;">0.001</td>
         </tr>
         <tr>
@@ -128,7 +128,7 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
         <tr>
             <td>ensemble x</td>
             <td>Opcional</td>
-            <td>ensemble estatístico.<ul><li>nve: microcanônico;</li><li>nvt: canônico;</li><li>npt: Gibbs;</li></ul></td>
+            <td>ensemble estatístico.<ul><li>nve: microcanônico;</li><li>nvt: canônico;</li><li>npt: Gibbs.</li></ul></td>
             <td style="text-align: center;">nve</td>
         </tr>
     </tbody>
