@@ -134,7 +134,7 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
     </tbody>
 </table>
 
-* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo ([berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e os parâmetros do termostato e barostato em picossegundos.
+* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo ([berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e as constantes temporais &tau;<sub>T</sub> e &tau;<sub>p</sub> referentes ao controle do termostato e barostato respectivamente em picossegundos.
 * No caso do ensemble *npt berendsen* o usuário também deverá fornecer a compressibilidade isotérmica (De acordo com Berendsen, para líquidos um valor aceitável seria aproximadamente 4,9x10<sup>-5</sup> atm<sup>-1</sup>).
 
 ## Variáveis da seção `&FORCE`
