@@ -62,6 +62,8 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Variáveis da seção `&MD`
 
+Na seção `&MD` o usuário define os parâmetros referentes ao processo de dinâmica molecular, como a pressão, temperatura, ensemble estatístico, timestep, quantidade de passos, etc.
+
 <table align=center style="table-layout:fixed">
     <col width="150px">
     <col width="100px">
@@ -77,40 +79,40 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
     </thead>
     <tbody>
         <tr>
-            <td>nhist</td>
+            <td>ntrialmax</td>
             <td>Obrigatório</td>
-            <td>xxx.</td>
-            <td style="text-align: center;">1</td>
+            <td>Quantidade total de passos.</td>
+            <td style="text-align: center;">-</td>
         </tr>
         <tr>
             <td>nrelax</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
-        </tr>
-        <tr>
-            <td>ntrialmax</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
+            <td>Opcional</td>
+            <td>Quantidade de passos referentes a fase de não-equilíbrio.</td>
+            <td style="text-align: center;">1</td>
         </tr>
         <tr>
             <td>text</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
+            <td>Opcional</td>
+            <td>Temperatura desejada.</td>
+            <td style="text-align: center;">0</td>
         </tr>
         <tr>
             <td>preext</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
+            <td>Opcional</td>
+            <td>Pressão desejada</td>
+            <td style="text-align: center;">1</td>
         </tr>
         <tr>
             <td>timestep</td>
-            <td></td>
-            <td></td>
-            <td style="text-align: center;">x</td>
+            <td>Opcional</td>
+            <td>Timestep</td>
+            <td style="text-align: center;">0.001</td>
+        </tr>
+        <tr>
+            <td>nhist</td>
+            <td>Opcional</td>
+            <td>Quantidade de frames que serão registrados em <i>HICOLM.AXSF</i>.</td>
+            <td style="text-align: center;">1</td>
         </tr>
         <tr>
             <td>rcutoff x y</td>
@@ -121,7 +123,13 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
                     <li>y: Largura do raio de corte.</li>
                 </ul>
             </td>
-            <td style="text-align: center;">0.9 0.1</td>
+            <td style="text-align: center;">9.0 0.1</td>
+        </tr>
+        <tr>
+            <td>ensemble x</td>
+            <td>Opcional</td>
+            <td>ensemble estatístico.<ul><li>nve: microcanônico;</li><li>nvt: canônico;</li><li>npt: Gibbs;</li></ul></td>
+            <td style="text-align: center;">nve</td>
         </tr>
     </tbody>
 </table>
