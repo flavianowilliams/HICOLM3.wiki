@@ -19,7 +19,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
     </thead>
     <tbody>
         <tr>
-            <td <span style="text-align: center;">cell</span></td>
+            <td><span style="text-align: center;"> cell</span></td>
             <td style="text-align: center;">Obrigatório</td>
             <td>Coordenadas da célula unitária. O programa utiliza a célula ortorrômbica simples na aplicação das condições de contorno periódicas.</td>
             <td style="text-align: center;">-</td>
