@@ -128,7 +128,7 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
         <tr>
             <td>ensemble x</td>
             <td>Opcional</td>
-            <td>ensemble estatístico.<ul><li>nve: microcanônico;</li><li>nvt: canônico;</li><li>npt: Gibbs.</li></ul></td>
+            <td>ensemble estatístico.<ul><li>x=nve (microcanônico);</li><li>x=nvt (canônico);</li><li>x=npt (Gibbs).</li></ul></td>
             <td style="text-align: center;">nve</td>
         </tr>
     </tbody>
