@@ -11,36 +11,36 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
     <col width="150px">
     <thead>
         <tr>
-            <th style="text-align: center;">Variável</th>
-            <th style="text-align: center;">Tipo</th>
+            <th style="text-align:center;">Variável</th>
+            <th style="text-align:center;">Tipo</th>
             <th>Descrição</th>
-            <th style="text-align: center;">Default</th>
+            <th style="text-align:center;">Default</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td style="text-align: center;">cell</td>
-            <td style="text-align: center;">Obrigatório</td>
+            <td style="text-align:center">cell</td>
+            <td style="text-align:center">Obrigatório</td>
             <td>Coordenadas da célula unitária. O programa utiliza a célula ortorrômbica simples na aplicação das condições de contorno periódicas.</td>
-            <td style="text-align: center;">-</td>
+            <td style="text-align:center;">-</td>
         </tr>
         <tr>
-            <td style="text-align: center;">reuse x</td>
-            <td style="text-align: center;">Opcional</td>
+            <td style="text-align:center">reuse x</td>
+            <td style="text-align:center">Opcional</td>
             <td><ul><li>x=0: O programa não reutiliza a simulação anterior.</li><li>x=1: O programa reutiliza as coordenadas posição da simulação anterior.</li><li>x=2: O programa reutiliza as coordenadas da posição e força da simulação anterior.</li><li>x=3: O programa reutiliza as coordenadas da posição, força e velocidade da simulação anterior.</li></ul></td>
-            <td style="text-align: center;">0</td>
+            <td style="text-align:center">0</td>
         </tr>
         <tr>
-            <td style="text-align: center;"> translate x y z</td>
-            <td style="text-align: center;"> Opcional</td>
+            <td style="text-align:center"> translate x y z</td>
+            <td style="text-align:center"> Opcional</td>
             <td> Translação das coordenadas atômicas. x, y e z representam as frações das constantes de rede a, b e c.</td>
-            <td style="text-align: center;"> 0.0 0.0 0.0</td>
+            <td style="text-align:center"> 0.0 0.0 0.0</td>
         </tr>
         <tr>
-            <td style="text-align: center;"> zmatrix x</td>
-            <td style="text-align: center;"> Opcional</td>
+            <td style="text-align:center"> zmatrix x</td>
+            <td style="text-align:center"> Opcional</td>
             <td> Erro máximo na determinação dos comprimentos de ligação da molécula. Exigido pela matriz Z.</td>
-            <td style="text-align: center;"> 0.5</td>
+            <td style="text-align:center"> 0.5</td>
         </tr>
     </tbody>
 </table>
