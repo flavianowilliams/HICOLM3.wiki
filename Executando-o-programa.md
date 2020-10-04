@@ -155,7 +155,7 @@ Abaixo temos outro exemplo. Neste caso o ensemble escolhido foi *npt Berendsen* 
 ```
 &STRUCT    
 ntrialmax 150000
-ensemble nvt berendsen 0.7 0.5 4.9e-5
+ensemble npt berendsen 0.7 0.5 4.9e-5
 rcutoff 6.5 0.1
 &END
 ```
