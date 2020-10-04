@@ -135,11 +135,11 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
 </table>
 
 * Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo ([berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e os parâmetros do termostato e barostato em picossegundos.
-* No caso do ensemble *npt berendsen* o usuário também deverá fornecer a compressibilidade isotérmica. 
+* No caso do ensemble *npt berendsen* o usuário também deverá fornecer a compressibilidade isotérmica (De acordo com Berendsen, para líquidos um valor aceitável seria aproximadamente 4,9x10<sup>-5</sup> atm<sup>-1</sup>).
 
 ## Variáveis da seção `&FORCE`
 
-A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`. Ambas subseções são opcionais, caso sejam omitidas o programa adotará as opções padrão de acordo com o campo de força AMBER99.
+A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER`). A subseção `$INTRA` refere-se as interações intramoleculares, enquanto que a subseção `$INTER` refere-se as interações intermoleculares (Van der Waals e coulombianas). Tanto a subseção `$INTRA` quanto a `$INTER` devem ser finalizadas com a linha `$END`. Ambas subseções são opcionais, caso sejam omitidas o programa adotará as opções padrão de acordo com o campo de força AMBER99.
 
 <table align=center style="table-layout:fixed;">
     <col width="150px">
