@@ -4,6 +4,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
 
 ## Variáveis da seção `&STRUCT`
 
+<div>
 <table style="table-layout:fixed; text-align=center;">
     <col width="150px">
     <col width="100px">
@@ -44,6 +45,7 @@ Para prosseguir com a execução do programa, o usuário poderá inserir certas 
         </tr>
     </tbody>
 </table>
+</div>
 
 * Se reuse for 1, 2 ou 3 o usuário deverá fornecer o arquivo *HICOLM.XSF* da simulação anterior.
 * Caso os valores fornecidos para as variáveis opcionais não forem adequados, o programa irá utilizar o seu valor default. No caso das variáveis obrigatórias, uma mensagem de erro irá aparecer em *HICOLM.out* e o programa irá terminar.
