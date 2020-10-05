@@ -60,7 +60,7 @@ Contém informações relevantes sobre o sistema físico, parâmetros de dinâmi
 &END
 ```
 #### Atenção
-É válido lembrar que a ordem nos quais as variáveis ou as seções são apresentadas não interferem na sua interpretação, desde que cada variável esteja dentro de sua seção correspondente.
+É válido lembrar que a ordem nos quais os parâmetros ou as seções são apresentadas não interferem na sua interpretação, desde que cada parâmetro esteja dentro de sua seção correspondente.
 
 * HICOLM.sys
 
