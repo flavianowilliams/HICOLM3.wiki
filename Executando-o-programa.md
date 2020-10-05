@@ -186,3 +186,33 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 </table>
 
 * Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+
+##### **Exemplo**
+Abaixo temos a descrição das interações intramoleculares adicionais da molécula de C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6. harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
+```
+&FORCE
+ $INTRA
+  molecule C2H4
+  bends* 5
+  3 1 4 harm 3.04 120.0
+  bends* 6
+  5 2 6 harm 3.04 120.0
+  dihedrals! 2
+  3 1 2 5 amber 1.0 1.1 180.0 2.0
+  4 1 2 6 amber 1.0 1.1 180.0 2.0
+ $END
+&END
+```
+
+##### **Exemplo**
+Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`. Essa descrição deve **obrigatoriamente** seguir as descrições de cada sítio molecular contida em *HICOLM.sys*.
+```
+&FORCE
+ $INTER
+  electrostatic fscs
+  vdw 2
+  CA CA amber 0.0860 3.8160
+  CA HA amber 0.0359 3.3670
+ $END
+&END
+```
