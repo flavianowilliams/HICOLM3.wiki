@@ -189,7 +189,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 * **Imediatamente** após a chamada `$INTRA`, o usuário deverá fornecer a identificação da molécula, na qual pretende alterar o seu campo de força, através do parâmetro `molecule x`. x neste caso refere-se a identificação dada a molécula de acordo com *HICOLM.sys*.
 
 ##### **Exemplo**
-Abaixo temos a descrição das interações intramoleculares adicionais da molécula de C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6 (neste caso os vértices se encontram nos átomos 1 e 2, respectivamente). harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
+Abaixo temos a descrição das interações intramoleculares adicionais da molécula C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6 (neste caso os vértices se encontram nos átomos 1 e 2, respectivamente). harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
 ```
 &FORCE
  $INTRA
@@ -206,7 +206,7 @@ Abaixo temos a descrição das interações intramoleculares adicionais da molé
 ```
 
 ##### **Exemplo**
-Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`. Essa descrição deve **obrigatoriamente** seguir as descrições de cada sítio molecular contida em *HICOLM.sys*.
+Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw, e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`. Essa descrição deve **obrigatoriamente** seguir as descrições de cada sítio contida em *HICOLM.sys*.
 ```
 &FORCE
  $INTER
