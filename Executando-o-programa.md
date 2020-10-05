@@ -64,7 +64,7 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 ## Parâmetros da seção `&MD`
 
-Na seção `&MD` o usuário define os parâmetros referentes ao processo de dinâmica molecular, como a pressão, temperatura, ensemble estatístico, timestep, quantidade de passos, etc.
+Na seção `&MD` o usuário define os parâmetros referentes ao método da dinâmica molecular, como a pressão, temperatura, ensemble estatístico, timestep, quantidade de passos, etc.
 
 <table align=center style="table-layout:fixed">
     <col width="150px">
