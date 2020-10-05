@@ -69,7 +69,7 @@ Na seção `&MD` o usuário define os parâmetros referentes ao processo de din�
 <table align=center style="table-layout:fixed">
     <col width="150px">
     <col width="100px">
-    <col width="450px">
+    <col width="550px">
     <col width="150px">
     <thead>
         <tr>
@@ -169,7 +169,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 <table align=center style="table-layout:fixed;">
     <col width="150px">
     <col width="100px">
-    <col width="450px">
+    <col width="550px">
     <col width="150px">
     <thead>
         <tr>
