@@ -19,7 +19,7 @@ se o usuário optar pela instalação default em ambientes baseados no Linux Deb
 #### Atenção
 * Caso a opção default seja escolhida, o compilador gfortran deverá estar pré-instalado no seu computador. Para os usuários das distribuições linux baseadas no debian, como ubuntu e linux Mint, a instalação do compilador pode ser feita através do gerenciador de pacotes apt-get. Assim, digite o comando
 ```
-sudo apt install build-essential
+sudo apt install gfortran
 ```
 * Caso queira utilizar o suporte gráfico ou os recursos de análise estatística fornecida pelo pacote HICOLM, o ambiente R deverá estar pré-instalado (as dicas para a instalação em uma distribuição linux podem ser obtidas em [cran.r-project.org](https://cran.r-project.org/bin/linux/ubuntu/README.html)). Em seguida execute o script prepare.R, que se encontra no diretório *contrib/R*.
 
