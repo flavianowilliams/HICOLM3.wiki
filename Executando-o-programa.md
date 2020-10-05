@@ -133,8 +133,8 @@ Na seção `&MD` o usuário define os parâmetros referentes ao método da dinâ
     </tbody>
 </table>
 
-* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo para o controle da temperatura e/ou pressão ([Berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [Nosé-Hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)) e as constantes temporais &tau;<sub>T</sub> e &tau;<sub>p</sub> referentes ao controle do termostato e barostato respectivamente em picossegundos.
-* Geralmente valores entre 0,1 e 2 ps são considerados aceitáveis para &tau;<sub>T</sub> e &tau;<sub>p</sub>.
+* Caso o usuário escolha os ensembles nvt e npt, ele deverá fornecer o algoritmo para o controle da temperatura e/ou pressão ([Berendsen](https://aip.scitation.org/doi/10.1063/1.448118) ou [Nosé-Hoover](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.31.1695)), e as constantes temporais &tau;<sub>T</sub> e &tau;<sub>p</sub> referentes ao controle do termostato e barostato respectivamente em picossegundos.
+* Geralmente valores entre 0,1 a 2 ps são considerados aceitáveis para &tau;<sub>T</sub> e &tau;<sub>p</sub>.
 * No caso do ensemble *npt berendsen* o usuário também deverá fornecer a compressibilidade isotérmica (De acordo com Berendsen, para líquidos um valor aceitável seria aproximadamente 4,9x10<sup>-5</sup> atm<sup>-1</sup>).
 
 ##### **Exemplo**
