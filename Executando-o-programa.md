@@ -188,7 +188,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 * Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
 
 ##### **Exemplo**
-Abaixo temos a descrição das interações intramoleculares adicionais da molécula de C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6. harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
+Abaixo temos a descrição das interações intramoleculares adicionais da molécula de C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6 (neste caso os vértices se encontram nos átomos 1 e 2, respectivamente). harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
 ```
 &FORCE
  $INTRA
