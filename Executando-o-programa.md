@@ -187,4 +187,4 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
     </tbody>
 </table>
 
-* Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581), que representa a interação eletrostática intermolecular, possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+* Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
