@@ -1,6 +1,6 @@
 # Principais parâmetros do programa HICOLM
 
-Para prosseguir com a execução do programa, o usuário poderá inserir certas parâmetros em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto outras são opcionais. Se o usuário escolher por omitir as parâmetros opcionais, o seu valor default será atribuído no lugar.
+Para prosseguir com a execução do programa, o usuário poderá inserir certas parâmetros em *HICOLM.in*. Algumas são consideradas obrigatórias, enquanto outras são opcionais. Se o usuário escolher omitir as parâmetros opcionais, o seu valor default será atribuído no lugar.
 
 ## Parâmetros da seção `&STRUCT`
 
