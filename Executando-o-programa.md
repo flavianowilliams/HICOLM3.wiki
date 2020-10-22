@@ -66,69 +66,67 @@ Abaixo temos um exemplo de uma seção `&STRUCT` referente a uma célula unitár
 
 Na seção `&MD` o usuário define os parâmetros referentes ao método da dinâmica molecular, como a pressão, temperatura, ensemble estatístico, timestep, quantidade de passos, etc.
 
-<table align=center style="table-layout:fixed">
+<table style="table-layout:fixed;  align=center; text-align: center">
     <col width="150px">
     <col width="100px">
     <col width="550px">
     <col width="150px">
     <thead>
         <tr>
-            <th>Parâmetro</th>
-            <th>Tipo</th>
-            <th>Descrição</th>
-            <th style="text-align: center;">Default</th>
+            <th  style="text-align: center">Parâmetro</th>
+            <th  style="text-align: center">Tipo</th>
+            <th  style="text-align: center">Descrição</th>
+            <th  style="text-align: center">Default</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>ntrialmax</td>
             <td>Obrigatório</td>
-            <td>Quantidade total de passos.</td>
-            <td style="text-align: center;">-</td>
+            <td style="text-align: left">Quantidade total de passos.</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>nrelax</td>
             <td>Opcional</td>
-            <td>Quantidade de passos referentes a fase de não-equilíbrio.</td>
-            <td style="text-align: center;">1</td>
+            <td style="text-align: left">Quantidade de passos referentes a fase de não-equilíbrio.</td>
+            <td>1</td>
         </tr>
         <tr>
             <td>text</td>
             <td>Opcional</td>
-            <td>Temperatura desejada.</td>
-            <td style="text-align: center;">0.0</td>
+            <td style="text-align: left">Temperatura desejada.</td>
+            <td>0.0</td>
         </tr>
         <tr>
             <td>preext</td>
             <td>Opcional</td>
-            <td>Pressão desejada.</td>
-            <td style="text-align: center;">1.0</td>
+            <td style="text-align: left">Pressão desejada.</td>
+            <td>1.0</td>
         </tr>
         <tr>
             <td>timestep</td>
             <td>Opcional</td>
-            <td>Timestep.</td>
-            <td style="text-align: center;">0.001</td>
+            <td style="text-align: left">Timestep.</td>
+            <td>0.001</td>
         </tr>
         <tr>
             <td>nhist</td>
             <td>Opcional</td>
-            <td>Quantidade de frames que serão registrados em <i>HICOLM.AXSF</i>.</td>
-            <td style="text-align: center;">1</td>
+            <td style="text-align: left">Quantidade de frames que serão registrados em <i>HICOLM.AXSF</i>.</td>
+            <td>1</td>
         </tr>
         <tr>
             <td>rcutoff x y</td>
             <td>Opcional</td>
-            <td>
-                Raio de corte (x) e largura do raio de corte (y)
-            </td>
-            <td style="text-align: center;">9.0 0.1</td>
+            <td style="text-align: left">Raio de corte (x) e largura do raio de corte (y)</td>
+            <td>9.0 0.1</td>
         </tr>
         <tr>
             <td>ensemble x</td>
             <td>Opcional</td>
-            <td>ensemble estatístico.<ul><li>x=nve (microcanônico);</li><li>x=nvt (canônico);</li><li>x=npt (Gibbs).</li></ul></td>
-            <td style="text-align: center;">nve</td>
+            <td style="text-align: left">ensemble estatístico.<ul><li>x=nve (microcanônico);</li><li>x=nvt (canônico);</li><li>x=npt (Gibbs).</li></ul></td>
+            <td>nve</td>
         </tr>
     </tbody>
 </table>
