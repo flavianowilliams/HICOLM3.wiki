@@ -175,15 +175,64 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
     </thead>
     <tbody>
         <tr>
-            <td>electrostatic</td>
+            <td>electrostatic x</td>
             <td>Opcional</td>
-            <td><ul><li style="text-align: left">coul: Potencial eletrostático padrão;<li style="text-align: left">fscs: Damped shifted force method.</li></li></ul></td>
+            <td style="text-align: left"><ul><li>x=coul (Potencial eletrostático padrão);<li>x=fscs (Damped shifted force method).</li></li></ul></td>
             <td>fscs</td>
+        </tr>
+        <tr>
+            <td>vdw i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Interação de Van der Waals. i representa a quantidade de interações entre pares.</td>
+            <td>Definido pelo programa</td>
+        </tr>
+        <tr>
+            <td>bonds# i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Potencial de ligação. i representa a quantidade de potenciais de ligação na molécula, definido manualmente pelo usuário.</td>
+            <td>Definido pelo programa</td>
+        </tr>
+        <tr>
+            <td>bonds* i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Potencial de ligação. i representa a ordem do potencial de ligação que será manualmente modificado pelo usuário.</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td>bends# i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Potencial angular. i representa a quantidade de potenciais angulares na molécula, definido manualmente pelo usuário.</td>
+            <td>Definido pelo programa</td>
+        </tr>
+        <tr>
+            <td>bends* i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Potencial angular. i representa a ordem do potencial angular que será manualmente modificado pelo usuário.</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td>dihedrals# i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Diedro próprio. i representa a quantidade de diedros na molécula, definido manualmente pelo usuário.</td>
+            <td>Definido pelo programa</td>
+        </tr>
+        <tr>
+            <td>dihedrals* i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Diedro próprio. i representa a ordem do diedro que será manualmente modificado pelo usuário.</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td>dihedrals! i</td>
+            <td>Opcional</td>
+            <td style="text-align: left">Diedros impróprios. i representa a quantidade de diedros impróprios que serão inseridos na molécula.</td>
+            <td>0</td>
         </tr>
     </tbody>
 </table>
 
-* Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+
+* O programa determina automaticamente a quantidade e os potenciais intramoleculares de ligação, angular e torção. No entanto, o usuário poderá, caso queira, modificar o campo de força inicialmente definido pelo programa através dos parâmetros `bonds`, `bends` e `dihedrals`.
 * **Imediatamente** após a chamada `$INTRA`, o usuário deverá fornecer a identificação da molécula, na qual pretende alterar o seu campo de força, através do parâmetro `molecule x`. x neste caso refere-se a identificação dada a molécula de acordo com *HICOLM.sys*.
 
 ##### **Exemplo**
@@ -203,8 +252,11 @@ Abaixo temos a descrição das interações intramoleculares adicionais da molé
 &END
 ```
 
+* Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
+* No caso da interação de Van der Waals (`vdw`), logo após a linha contendo vdw, o usuário deverá fornecer as interações entre pares, na seguinte ordem: **sítio, sítio, tipo, parâmetros**. As descrições dos sítios devem **obrigatoriamente** seguir as descrições de cada sítio contida em *HICOLM.sys*.
+
 ##### **Exemplo**
-Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw, e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`. Essa descrição deve **obrigatoriamente** seguir as descrições de cada sítio contida em *HICOLM.sys*.
+Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw, e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`.
 ```
 &FORCE
  $INTER
