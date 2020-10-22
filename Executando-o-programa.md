@@ -232,7 +232,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 </table>
 
 
-* O programa determina automaticamente a quantidade e os potenciais intramoleculares de ligação, angular e torção. No entanto, o usuário poderá, caso queira, modificar o campo de força inicialmente definido pelo programa através dos parâmetros `bonds`, `bends` e `dihedrals`.
+* O programa determina automaticamente a quantidade e os potenciais intramoleculares de ligação, angular e torção. No entanto, o usuário poderá, caso queira, modificar o campo de força inicialmente definido através dos parâmetros `bonds`, `bends` e `dihedrals`.
 * **Imediatamente** após a chamada `$INTRA`, o usuário deverá fornecer a identificação da molécula, na qual pretende alterar o seu campo de força, através do parâmetro `molecule x`. x neste caso refere-se a identificação dada a molécula de acordo com *HICOLM.sys*.
 
 ##### **Exemplo**
