@@ -234,13 +234,20 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
 
 * O programa determina automaticamente a quantidade e os potenciais intramoleculares de ligação, angular e torção. No entanto, o usuário poderá, caso queira, modificar o campo de força inicialmente definido através dos parâmetros `bonds`, `bends` e `dihedrals`.
 * **Imediatamente** após a chamada `$INTRA`, o usuário deverá fornecer a identificação da molécula, na qual pretende alterar o seu campo de força, através do parâmetro `molecule x`. x neste caso refere-se a identificação dada a molécula de acordo com *HICOLM.sys*.
+* Caso o usuário defina os parâmetros `bonds`, `bends` e `dihedrals` seguidos por `#`, os potenciais anteriormente definidos pelo programa serão *cancelados*, e os novos valores serão atribuídos em seguida.
 
 ##### **Exemplo**
-Abaixo temos a descrição das interações intramoleculares adicionais da molécula C2H4. Neste caso os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6 (neste caso os vértices se encontram nos átomos 1 e 2, respectivamente). harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
+Abaixo temos a descrição das interações intramoleculares adicionais da molécula C2H4. Neste caso foi determinado que a molécula possui 5 potenciais de ligação, 1-2, 1-3, 1-4, 2-5 e 2-6, seguidos pelo tipo de potencial (AMBER) e os parâmetros de regem a sua função.Os potenciais angulares de ordem cinco e seis (que foram inicialmente atribuídos pelo programa) estão sendo alterados das coordenadas angulares 3-1-4 e 5-2-6 (neste caso os vértices se encontram nos átomos 1 e 2, respectivamente). harm refere-se ao potencial harmônico, seguido pelos parâmetros correspondentes. O exemplo também mostra a adição de dois potenciais de torçãos, além daqueles fornecidos automaticamente pelo programa, representando assim dois diedros impróprios.
 ```
 &FORCE
  $INTRA
   molecule C2H4
+  bonds# 5
+    1     2   amber    469.00     1.40
+    1     3   amber    367.00     1.08
+    1     4   amber    367.00     1.08
+    2     5   amber    367.00     1.08
+    2     6   amber    367.00     1.08
   bends* 5
   3 1 4 harm 3.04 120.0
   bends* 6
