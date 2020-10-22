@@ -169,18 +169,18 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
     <col width="150px">
     <thead>
         <tr>
-            <th>Parâmetro</th>
-            <th>Tipo</th>
-            <th>Descrição</th>
-            <th style="text-align: center;">Default</th>
+            <th  style="text-align: center">Parâmetro</th>
+            <th  style="text-align: center">Tipo</th>
+            <th  style="text-align: center">Descrição</th>
+            <th  style="text-align: center">Default</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>electrostatic</td>
             <td>Opcional</td>
-            <td><ul><li>coul: Potencial eletrostático padrão;<li>fscs: Damped shifted force method.</li></li></ul></td>
-            <td style="text-align: center;">fscs</td>
+            <td><ul><li style="text-align: left">coul: Potencial eletrostático padrão;<li style="text-align: left">fscs: Damped shifted force method.</li></li></ul></td>
+            <td>fscs</td>
         </tr>
     </tbody>
 </table>
