@@ -253,7 +253,7 @@ Abaixo temos a descrição das interações intramoleculares adicionais da molé
 ```
 
 * Para as interações intermoleculares, o programa HICOLM possui duas opções disponíveis, *coul* e *fscs*. Testes realizados para alguns sistemas condensados demonstraram que o método [*fscs*](http://aip.scitation.org/doi/10.1063/1.2206581) possui maior estabilidade durante o processo de dinâmica molecular em comparação ao cálculo tradicional, representado pela opção *coul*.
-* No caso da interação de Van der Waals (`vdw`), logo após a linha contendo vdw, o usuário deverá fornecer as interações entre pares, na seguinte ordem: **sítio, sítio, tipo, parâmetros**. As descrições dos sítios devem **obrigatoriamente** seguir as descrições de cada sítio contida em *HICOLM.sys*.
+* No caso da interação de Van der Waals (`vdw`), logo após a linha contendo o parâmetro o usuário deverá fornecer as interações entre pares, na seguinte ordem: **sítio, sítio, tipo, parâmetros**. As descrições dos sítios devem **obrigatoriamente** seguir as descrições de cada sítio contida em *HICOLM.sys*.
 
 ##### **Exemplo**
 Abaixo temos a descrição das interações intermoleculares de Van der Waals através da chamada vdw, e coulombiana através da chamada `electrostatic fscs`. No caso temos dois potenciais representados pelos pares `CA-CA` e `CA-HA`.
