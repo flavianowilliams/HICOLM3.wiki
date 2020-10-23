@@ -106,6 +106,7 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
     <col width="200px">
     <col width="200px">
     <col width="200px">
+    <col width="200px">
     <thead>
         <tr>
             <td>Propriedade</td>
