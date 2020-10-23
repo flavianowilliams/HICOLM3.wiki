@@ -104,13 +104,13 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
 
 <table style="text-align: center; align: center; table-layout: fixed">
     <thead>
-        <tr>
+        <tr style="text-align: center">
             <td>Propriedade</td>
             <td>Unidade de entrada</td>
             <td>Símbolo</td>
             <td>Conversão para o SI</td>
         </tr>
-        <tbody>
+        <tbody style="text-align: center">
             <tr>
                 <td>Comprimento</td>
                 <td>Angstrom</td>
