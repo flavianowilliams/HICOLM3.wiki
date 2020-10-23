@@ -111,7 +111,7 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
             <td>Conversão para o SI</td>
         </tr>
         <tbody style="text-align: center">
-            <tr style="text-align: center">
+            <tr>
                 <td>Comprimento</td>
                 <td>Angstrom</td>
                 <td>&#8491</td>
