@@ -100,7 +100,7 @@ Contém os valores de posição, força, velocidade e coordenadas da célula unt
 Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato [AXSF](http://www.xcrysden.org/doc/XSF.html#__toc__7) e é perfeito para a construção e visualização de animações e vídeos.
 
 # Unidades de medida
-Internamente, ao realizar os cálculos o programa trabalha com o sistema de unidades atômicas, no entanto ao definir os valores dos parâmetros de entrada, o usuário deverá estar atento as suas unidades de medida. A tabela abaixo apresenta as unidades de medida dos parâmetros de entrada e a correspondente conversão para o sistema de unidades atômicas. Em relação aos valores de saída, as suas unidades são as mesmas adotadas para os parâmetros de entrada.
+Internamente, ao realizar os cálculos o programa trabalha com o sistema de unidades atômicas, no entanto ao definir os valores dos parâmetros de entrada, o usuário deverá estar atento as suas unidades de medida. A tabela abaixo apresenta as unidades de medida dos parâmetros de entrada e a correspondente conversão para o sistema de unidades atômicas. Em relação aos valores de saída, as suas unidades são as mesmas adotadas nos parâmetros de entrada.
 
 <table style="text-align: center; align: center; table-layout: fixed">
     <thead>
