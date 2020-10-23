@@ -112,49 +112,49 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
         </tr>
     </thead>
     <tbody>
-        <tr style="text-align: center">
+        <tr>
             <td>Comprimento</td>
             <td>Angstrom</td>
             <td>&#8491</td>
             <td>10<sup>-10</sup> m</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Energia</td>
             <td>kilocalorias por mol</td>
             <td>kcal/mol</td>
             <td>1,66x10<sup>-21</sup> J</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Pressão</td>
             <td>Atmosfera</td>
             <td>atm</td>
             <td>1,01325x10<sup>5</sup> Pa</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Massa</td>
             <td>kilograma</td>
             <td>kg</td>
             <td>kg</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Tempo</td>
             <td>Picossegundos</td>
             <td>ps</td>
             <td>10<sup>-12</sup> s</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Temperatura</td>
             <td>Kelvin</td>
             <td>K</td>
             <td>K</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Carga elétrica</td>
             <td>Carga elementar</td>
             <td>e</td>
             <td>1,6x10<sup>-19</sup> C</td>
         </tr>
-        <tr style="text-align: center">
+        <tr>
             <td>Ângulo</td>
             <td>Graus</td>
             <td>graus</td>
