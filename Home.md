@@ -103,10 +103,6 @@ Contém as coordenadas da posição, força e velocidade de cada átomo e as coo
 Internamente, ao realizar os cálculos o programa trabalha com o sistema de unidades atômicas, no entanto ao definir os valores dos parâmetros de entrada, o usuário deverá estar atento as suas unidades de medida. A tabela abaixo apresenta as unidades de medida dos parâmetros de entrada e a correspondente conversão para o sistema de unidades atômicas. Em relação aos valores de saída, as suas unidades são as mesmas adotadas para os parâmetros de entrada.
 
 <table style="text-align: center: align: center">
-    <col width="200px">
-    <col width="200px">
-    <col width="200px">
-    <col width="200px">
     <thead>
         <tr>
             <td>Propriedade</td>
