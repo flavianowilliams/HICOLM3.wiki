@@ -243,18 +243,18 @@ Abaixo temos a descrição das interações intramoleculares adicionais da molé
  $INTRA
   molecule C2H4
   bonds# 5
-    1     2   amber    469.00     1.40
-    1     3   amber    367.00     1.08
-    1     4   amber    367.00     1.08
-    2     5   amber    367.00     1.08
-    2     6   amber    367.00     1.08
+   1 2 amber 469.00 1.40
+   1 3 amber 367.00 1.08
+   1 4 amber 367.00 1.08
+   2 5 amber 367.00 1.08
+   2 6 amber 367.00 1.08
   bends* 5
-  3 1 4 harm 3.04 120.0
+   3 1 4 harm 3.04 120.0
   bends* 6
-  5 2 6 harm 3.04 120.0
+   5 2 6 harm 3.04 120.0
   dihedrals! 2
-  3 1 2 5 amber 1.0 1.1 180.0 2.0
-  4 1 2 6 amber 1.0 1.1 180.0 2.0
+   3 1 2 5 amber 1.0 1.1 180.0 2.0
+   4 1 2 6 amber 1.0 1.1 180.0 2.0
  $END
 &END
 ```
@@ -269,8 +269,8 @@ Abaixo temos a descrição das interações intermoleculares de Van der Waals at
  $INTER
   electrostatic fscs
   vdw 2
-  CA CA amber 0.0860 3.8160
-  CA HA amber 0.0359 3.3670
+   CA CA amber 0.0860 3.8160
+   CA HA amber 0.0359 3.3670
  $END
 &END
 ```
