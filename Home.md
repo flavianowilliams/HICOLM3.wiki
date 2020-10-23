@@ -105,10 +105,10 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
 <table style="text-align: center; align: center; table-layout: fixed">
     <thead>
         <tr style="text-align: center">
-            <td>Propriedade</td>
-            <td>Unidade de entrada</td>
-            <td>Símbolo</td>
-            <td>Conversão para o SI</td>
+            <th>Propriedade</th>
+            <th>Unidade de entrada</th>
+            <th>Símbolo</th>
+            <th>Conversão para o SI</th>
         </tr>
     </thead>
     <tbody>
