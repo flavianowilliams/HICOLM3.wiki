@@ -112,7 +112,7 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
         </tr>
     </thead>
     <tbody>
-        <tr style="text-align: center">
+        <tr>
             <td>Comprimento</td>
             <td>Angstrom</td>
             <td>&#8491</td>
