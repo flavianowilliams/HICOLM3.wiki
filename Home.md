@@ -115,49 +115,49 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
                 <td>Comprimento</td>
                 <td>Angstrom</td>
                 <td>&#8491</td>
-                <td>10<sup>-10</sup></td>
+                <td>10<sup>-10</sup> m</td>
             </tr>
             <tr>
                 <td>Energia</td>
                 <td>kilocalorias por mol</td>
                 <td>kcal/mol</td>
-                <td>1,66x10<sup>-21</sup></td>
+                <td>1,66x10<sup>-21</sup> J</td>
             </tr>
             <tr>
                 <td>Pressão</td>
                 <td>Atmosfera</td>
                 <td>atm</td>
-                <td>1,01325x10<sup>5</sup></td>
+                <td>1,01325x10<sup>5</sup> Pa</td>
             </tr>
             <tr>
                 <td>Massa</td>
                 <td>kilograma</td>
                 <td>kg</td>
-                <td>1</td>
+                <td>kg</td>
             </tr>
             <tr>
                 <td>Tempo</td>
                 <td>Picossegundos</td>
                 <td>ps</td>
-                <td>10<sup>-12</sup></td>
+                <td>10<sup>-12</sup> s</td>
             </tr>
             <tr>
                 <td>Temperatura</td>
                 <td>Kelvin</td>
                 <td>K</td>
-                <td>1</td>
+                <td>K</td>
             </tr>
             <tr>
                 <td>Carga elétrica</td>
                 <td>Carga elementar</td>
                 <td>e</td>
-                <td>1,6x10<sup>-19</sup></td>
+                <td>1,6x10<sup>-19</sup> C</td>
             </tr>
             <tr>
                 <td>Ângulo</td>
                 <td>Graus</td>
                 <td>graus</td>
-                <td>0,0174533</td>
+                <td>0,0174533 rad</td>
             </tr>
         </tbody>
     </thead>
