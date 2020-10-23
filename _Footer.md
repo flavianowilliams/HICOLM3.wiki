@@ -1,1 +1,1 @@
-Este manual refere-se a versão v2.0.1 ou posterior.
+Este documento é referente a versão v2.0.1 ou posterior.
