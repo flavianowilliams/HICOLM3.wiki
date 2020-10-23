@@ -110,50 +110,50 @@ Internamente, ao realizar os cálculos o programa trabalha com o sistema de unid
             <td>Símbolo</td>
             <td>Conversão para o SI</td>
         </tr>
-        <tbody style="text-align: center">
-            <tr>
+        <tbody>
+            <tr style="text-align: center">
                 <td>Comprimento</td>
                 <td>Angstrom</td>
                 <td>&#8491</td>
                 <td>10<sup>-10</sup> m</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Energia</td>
                 <td>kilocalorias por mol</td>
                 <td>kcal/mol</td>
                 <td>1,66x10<sup>-21</sup> J</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Pressão</td>
                 <td>Atmosfera</td>
                 <td>atm</td>
                 <td>1,01325x10<sup>5</sup> Pa</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Massa</td>
                 <td>kilograma</td>
                 <td>kg</td>
                 <td>kg</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Tempo</td>
                 <td>Picossegundos</td>
                 <td>ps</td>
                 <td>10<sup>-12</sup> s</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Temperatura</td>
                 <td>Kelvin</td>
                 <td>K</td>
                 <td>K</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Carga elétrica</td>
                 <td>Carga elementar</td>
                 <td>e</td>
                 <td>1,6x10<sup>-19</sup> C</td>
             </tr>
-            <tr>
+            <tr style="text-align: center">
                 <td>Ângulo</td>
                 <td>Graus</td>
                 <td>graus</td>
