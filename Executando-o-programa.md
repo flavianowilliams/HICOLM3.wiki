@@ -196,7 +196,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
             <td>bonds* i</td>
             <td>Opcional</td>
             <td style="text-align: left">Potencial de ligação. i representa a ordem do potencial de ligação que será manualmente alterado pelo usuário.</td>
-            <td>0</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>bends# i</td>
@@ -208,7 +208,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
             <td>bends* i</td>
             <td>Opcional</td>
             <td style="text-align: left">Potencial angular. i representa a ordem do potencial angular que será manualmente alterado pelo usuário.</td>
-            <td>0</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>dihedrals# i</td>
@@ -220,7 +220,7 @@ A seção `&FORCE` pode ser constituída de duas subseções (`$INTRA` e `$INTER
             <td>dihedrals* i</td>
             <td>Opcional</td>
             <td style="text-align: left">Diedro próprio. i representa a ordem do diedro que será manualmente alterado pelo usuário.</td>
-            <td>0</td>
+            <td>-</td>
         </tr>
         <tr>
             <td>dihedrals! i</td>
