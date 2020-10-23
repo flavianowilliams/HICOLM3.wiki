@@ -99,6 +99,73 @@ Contém os valores de posição, força, velocidade e coordenadas da célula unt
 
 Contém as coordenadas da posição, força e velocidade de cada átomo e as coodenadas da célula unitária. O arquivo *HICOLM.AXSF* se encontra no formato [AXSF](http://www.xcrysden.org/doc/XSF.html#__toc__7) e é perfeito para a construção e visualização de animações e vídeos.
 
+# Unidades de medida
+Internamente, ao realizar os cálculos o programa trabalha com o sistema de unidades atômicas, no entanto ao definir os valores dos parâmetros de entrada, o usuário deverá estar atento as suas unidades de medida. A tabela abaixo apresenta as unidades de medida dos parâmetros de entrada e a correspondente conversão para o sistema de unidades atômicas. Em relação aos valores de saída, as suas unidades são as mesmas adotadas para os parâmetros de entrada.
+
+<table style="text-align: center">
+    <col width="200px">
+    <col width="200px">
+    <col width="200px">
+    <thead>
+        <tr>
+            <td>Propriedade</td>
+            <td>Unidade de entrada</td>
+            <td>Símbolo</td>
+            <td>Conversão para o SI</td>
+        </tr>
+        <tbody>
+            <tr>
+                <td>Comprimento</td>
+                <td>Angstrom</td>
+                <td>&#8491</td>
+                <td>10<sup>-10</sup></td>
+            </tr>
+            <tr>
+                <td>Energia</td>
+                <td>kilocalorias por mol</td>
+                <td>kcal/mol</td>
+                <td>1,66x10<sup>-21</sup></td>
+            </tr>
+            <tr>
+                <td>Pressão</td>
+                <td>Atmosfera</td>
+                <td>atm</td>
+                <td>1,01325x10<sup>5</sup></td>
+            </tr>
+            <tr>
+                <td>Massa</td>
+                <td>kilograma</td>
+                <td>kg</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Tempo</td>
+                <td>Picossegundos</td>
+                <td>ps</td>
+                <td>10<sup>-12</sup></td>
+            </tr>
+            <tr>
+                <td>Temperatura</td>
+                <td>Kelvin</td>
+                <td>K</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Carga elétrica</td>
+                <td>Carga elementar</td>
+                <td>e</td>
+                <td>1,6x10<sup>-19</sup></td>
+            </tr>
+            <tr>
+                <td>Ângulo</td>
+                <td>Graus</td>
+                <td>graus</td>
+                <td>0,0174533</td>
+            </tr>
+        </tbody>
+    </thead>
+</table>
+
 # Iniciando uma simulação
 O usuário poderá iniciar uma simulação executando em seu terminal o comando
 ```
