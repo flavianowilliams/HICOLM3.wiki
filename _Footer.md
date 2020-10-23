@@ -1,1 +1,1 @@
-Manual do usuário
+Este manual refere-se a versão v2.0.1 ou posterior.
