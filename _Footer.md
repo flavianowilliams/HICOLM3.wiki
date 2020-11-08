@@ -1,1 +1,1 @@
-Este documento é referente a versão v2.0.1 ou posterior.
+Este documento é referente a versões posteriores a v2.2.1.
